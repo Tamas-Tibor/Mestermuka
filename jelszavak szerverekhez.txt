@@ -1,0 +1,14 @@
+WIN-DC1
+
+Felhasználó név: Administrator
+Jelszó: Iskola2026!
+
+LIN-WEB1
+
+Felhasználó név: rendszergazda
+Jelszó: Iskola2026!
+
+WIN-CLI1
+
+Felhasználó : diak1, tanar1
+Jelszó: Iskola2026!
